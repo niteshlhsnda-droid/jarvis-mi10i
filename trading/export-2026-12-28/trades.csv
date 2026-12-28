@@ -1,0 +1,15 @@
+date,version,tab,owner,strategy,instrument,qty_positions,entry_ist,exit_ist,booked_inr,open_inr,status,lesson
+2026-12-27,V1,Jarvis-1 Iron Condor,Jarvis,futures basket (name mismatch),20 Jan FUT,20,2026-12-27 12:49 stale,2026-12-28 11:05,35028,0,booked,reversal+size not edge
+2026-12-27,V1,Jarvis-2 Bull Put Spread,Jarvis,futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,43786,0,booked,copy bet
+2026-12-27,V1,Jarvis-3 Bear Call Spread,Jarvis,futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,48024,0,booked,copy bet
+2026-12-27,V1,Earendel-Trend,Earendel,futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,50123,0,booked,copy bet
+2026-12-27,V1,Earendel-MeanRevert,Earendel,futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,63045,0,booked,best tab timing exit
+2026-12-27,V1,Earendel-EventGuard,Earendel,futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,60431,0,booked,copy bet
+2026-12-27,V1,Foxy-Nifty Swing,Foxy,futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,43959,0,booked,copy bet
+2026-12-27,V1,Foxy-BankNifty Range,Foxy,bank futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,9619,0,booked,bank concentration morning -86721
+2026-12-27,V1,Foxy-Quality Momentum,Foxy,futures basket,20 Jan FUT,20,2026-12-27 12:49,2026-12-28 11:05,37693,0,booked,copy bet
+2026-12-28,V2,V2-Jarvis-BearHedge,Jarvis,bear put debit spread,Buy25200PE155.65 Sell24900PE66.10 05Jan qty65 debit5821,2,2026-12-28 09:39,2026-12-28 10:22,-1238,0,booked,peak+728 late exit sign-in delay
+2026-12-28,V2,V2 other 8 tabs,All,empty no-trade,-,0,2026-12-28 09:39,-,0,0,empty,correct no-trade
+2026-12-28,V3,V3-A-TrendSpread,Jarvis,bull call debit spread,Buy25450CE159.90 Sell25650CE81.20 05Jan qty65 debit5116,2,2026-12-28 10:31,open protect512 book1023 cut-1000,0,260,open 11:09,slow wide debit decay normal 5k
+2026-12-28,V3,V3-B-RangeCondor,Jarvis,empty condor slot IVP>60 only,-,0,2026-12-28 09:56,-,0,0,empty,IVP low correct
+2026-12-28,V3,V3-C-HedgeEvent,Jarvis,empty hedge slot,-,0,2026-12-28 09:56,-,0,0,empty,no trigger
